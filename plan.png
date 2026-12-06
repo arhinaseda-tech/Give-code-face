@@ -1,0 +1,40 @@
+# Pseudocode – Grade Checker
+
+**START**
+
+1. Display "Welcome to Grade Checker".
+
+2. Ask the user to enter the first course score.
+3. Ask the user to enter the second course score.
+4. Ask the user to enter the third course score.
+
+5. Check whether all three scores are valid:
+   - If any score is less than 0 or greater than 100:
+     - Display "Invalid score. Please enter scores between 0 and 100."
+   - ELSE:
+     - Calculate the average of the three scores:
+       - Average = (Score1 + Score2 + Score3) / 3
+
+6. Determine the grade for each course:
+   - IF score is 80 or above, assign grade A.
+   - ELSE IF score is 70 or above, assign grade B.
+   - ELSE IF score is 60 or above, assign grade C.
+   - ELSE IF score is 50 or above, assign grade D.
+   - ELSE assign grade F.
+
+7. Determine the overall performance:
+   - IF average is 80 or above, display "Excellent".
+   - ELSE IF average is 70 or above, display "Very Good".
+   - ELSE IF average is 60 or above, display "Good".
+   - ELSE IF average is 50 or above, display "Pass".
+   - ELSE display "Needs Improvement".
+
+8. Check whether all three course scores are 50 or above:
+   - IF all three scores are 50 or above:
+     - Display "You passed all courses".
+   - ELSE:
+     - Display "You failed one or more courses".
+
+9. Display the three course grades, average score and overall performance.
+
+**END**
