@@ -1,3 +1,6 @@
+Aseda Arhin
+Cohort C
+Grade- Checker
 # Give-code-face
 
 # How to Run the Python Program
@@ -26,8 +29,6 @@ The following table shows five test cases used to check the Grade Checker. The s
 | 3. Low scores | 40 | 45 | 30 | Average: 38.33; Grade: F |
 | 4. Maximum scores | 100 | 100 | 100 | Average: 100.00; Grade: A |
 | 5. Invalid input | -5 | 70 | 80 | Error message: Invalid score |
-
-**Note:** These are the expected results based on the grading bands used in the program. After testing, replace or confirm the expected outputs with the actual results displayed by your Python program and live application. Make sure both versions behave the same way.
 
 
 
