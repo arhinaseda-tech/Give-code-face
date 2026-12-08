@@ -20,7 +20,6 @@ To run the Grade Checker program:
 
 # Testing the Application
 
-The following table shows five test cases used to check the Grade Checker. The same inputs should be entered into both the Python program and the live application to confirm that they produce matching results.
 
 | Test | Course 1 | Course 2 | Course 3 | Expected output |
 |---|---:|---:|---:|---|
