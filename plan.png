@@ -1,6 +1,6 @@
-# Pseudocode – Grade Checker
+Pseudocode – Grade Checker
 
-**START**
+START
 
 1. Display "Welcome to Grade Checker".
 
@@ -37,4 +37,4 @@
 
 9. Display the three course grades, average score and overall performance.
 
-**END**
+END
