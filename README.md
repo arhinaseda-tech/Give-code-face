@@ -1,6 +1,6 @@
-Aseda Arhin
-Cohort C
-Grade- Checker
+#Aseda Arhin
+#Cohort C
+#Grade- Checker
 # Give-code-face
 
 # How to Run the Python Program
